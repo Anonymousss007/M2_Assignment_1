@@ -54,7 +54,30 @@ a {
     height: 100px;
     width: 100px;
     border: 2px solid black;
-    align-self: flex-start;
+}
+
+@media (max-width: 300px) {
+  .inner {
+    background-color: green;
+  }
+}
+
+@media (min-width: 301px) and (max-width: 400px) {
+  .inner {
+    background-color: pink;
+  }
+}
+
+@media (min-width: 401px) and (max-width: 600px) {
+  .inner {
+    background-color: red;
+  }
+}
+
+@media (min-width: 601px) {
+  .inner {
+    background-color: blue;
+  }
 }
 
 .box {
