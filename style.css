@@ -9,6 +9,7 @@
     color: white;
     padding: 5px;
     background-color: #0F1111;
+    justify-content: space-evenly;
 }
 
 a {
@@ -19,20 +20,8 @@ a {
 #logo {
     color: #F08804;
     text-decoration: none;
-    margin-right: 150px;
     font-size: 25px;
-}
-
-#acc {
-    margin-right: 150px;
-}
-
-#cart {
-    margin-right: 150px;
-}
-
-#Contact {
-    margin-right: 150px;
+    margin-left: 0;
 }
 
 #bar {
@@ -52,9 +41,20 @@ a {
     text-transform: uppercase;
 }
 
-div {
-    display: inline-block;
+.outer {
+    display: flex;
+    height: 300px;
+    width: 500px;
     border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    align-self: flex-start;
 }
 
 .box {
