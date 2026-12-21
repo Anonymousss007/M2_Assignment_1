@@ -52,22 +52,36 @@ a {
     text-transform: uppercase;
 }
 
-#outer {
-    font-size: 25px;
+div {
+    display: inline-block;
+    border: 2px solid black;
 }
 
-#inner {
-    font-size: 10px;
-}
-
-.box {
+.box1 {
     width: 100px;
     height: 100px;
-    background-color: green;
-    border: 2px solid black;
-    border-radius: 50%;
+    background-color: rgba(200, 200, 200, 0.5);
 }
 
-button {
-    background-color: green;
+.box2 {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(150, 200, 250, 0.5)
+}
+
+.box3 {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(112, 12, 34, 0.5)
+}
+
+footer {
+    position: fixed;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 5px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
 }
