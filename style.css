@@ -1,21 +1,26 @@
 * {
     font-family: 'Times New Roman';
+    padding: 0;
 }
 
 .navbar {
     display: flex;
-    height: 30px;
+    height: 60px;
     color: white;
-    background-color: black;
-    padding: 10px;
-    font-size: 15px;
+    padding: 5px;
+    background-color: #0F1111;
+}
+
+a {
+    text-decoration: none;
+    color: white;
 }
 
 #logo {
-    color: #FF9900;
+    color: #F08804;
     text-decoration: none;
     margin-right: 150px;
-    font-size: 20px;
+    font-size: 25px;
 }
 
 #acc {
