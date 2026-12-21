@@ -2,6 +2,45 @@
     font-family: 'Times New Roman';
 }
 
+.navbar {
+    display: flex;
+    height: 30px;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#logo {
+    color: #FF9900;
+    text-decoration: none;
+    margin-right: 150px;
+    font-size: 20px;
+}
+
+#acc {
+    margin-right: 150px;
+}
+
+#cart {
+    margin-right: 150px;
+}
+
+#Contact {
+    margin-right: 150px;
+}
+
+#bar {
+    height: 20px;
+    margin-right: 5px;
+}
+
+#search {
+    height: 25px;
+    color: white;
+    background-color: #FF9900;
+}
+
 .heading {
     color: red;
     text-align: center;
@@ -14,6 +53,14 @@
 
 #inner {
     font-size: 10px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    border: 2px solid black;
+    border-radius: 50%;
 }
 
 button {
